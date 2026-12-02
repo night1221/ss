@@ -1,0 +1,235 @@
+1) Django and DRF.object-oriented programming. MySQL and PostgreSQL. Git.
+2) Django, Django REST Framework (DRF), and FastAPI. Alembic and Django ORM. object-oriented programming. MySQL and PostgreSQL. Git 
+3)Django (DRF) або FastAPI. Database. PySide6 / PyQt6. Data Processing (ETL)
+4)Fast API + React. MySQL, PostgreSQL, SQLAlchemy, Alembic. Bachelor's or Master's degree in Computer Science, Software Engineering.
+5) Django web applications. PostgreSQL. Operate core AWS services (EC2, S3). REST APIs. front-end basics (HTML, CSS, JavaScript). Docker, Kubernetes, and CI/CD pipelines. Experience in an Agile environment. 
+6)NumPy. Git. Linux. Raspberry Pi.
+Arduino. SDR. GNU Radio.C/C++. Робота з електронікою. RF. Паяльник та вимірювальне обладнання.
+7)LLM (HuggingFace Transformers, prompt engineering, RAG та векторними базами даних (FAISS, ChromaDB. Базове розуміння ML/DL . PyTorch або TensorFlow, NLP . fine-tuning моделей (LoRA, QLoRA. 
+8) Node.js / React .NET. Python 
+9)Figma. UI/UX design principles. 
+10)JavaScript, TypeScript and either React (for Front-End) or Node.js (for Back-End). REST API. git. personal pet projects or code on GitHub. 
+11) тестувати окремі API, інтеграції та компоненти LLM/RAG-пайплайнів. chunking. embeddings. LLM-моделей та агентних систем. RAG. LangChain, LlamaIndex чи аналогічних інструментів. Qdrant, Pinecone, pgvector, Weaviate. scikit-learn або PyTorch.
+12) Backend: Python, FastAPI, Pydantic, asyncio, SQLAlchemy, REST API та webhooks.
+Дані й пошук: PostgreSQL + pgvector, Qdrant як альтернатива, TencentDB for PostgreSQL, Redis, Kafka, S3 / MinIO.
+Агенти та знання: LangGraph, LangChain, MCP, Docling, embeddings і rerankers.
+Моделі та доступ: OpenAI API, Anthropic Claude API, Google Gemini API; OpenRouter і NezhaGate.
+Класичний ML: NumPy, pandas, Polars, SciPy, scikit-learn, LightGBM, CatBoost / XGBoost, Optuna, SHAP.
+Deep Learning і NLP: PyTorch, Hugging Face Transformers, Sentence Transformers, PEFT / LoRA.
+Спеціалізований ML: statsmodels для часових рядів; lifelines / scikit-survival для survival analysis; EconML / DoWhy для оцінки ефектів; NetworkX для графового аналізу.
+MLOps: MLflow, DVC, Docker, CI/CD, пакетний та онлайн-інференс, контроль якості даних і моделей.
+Спостереження за сервісами: Langfuse, OpenTelemetry, Prometheus, Grafana.
+13) Python, Pandas, NumPy, Scikit-learn, XGBoost/LightGBM, знання статистики та ML-алгоритмів.
+Досвід із LangChain, LlamaIndex, PyTorch або TensorFlow/Keras; розуміння RAG, embeddings, tokenization та semantic similarity.
+Просунутий SQL, досвід із NoSQL базами даних.
+Практичні навички роботи з FastAPI/Flask, Git, Docker, CI/CD, AWS або GCP.Banking/FinTech, Computer Vision або Speech-to-Text / Text-to-Speech.
+Робота з AI Agents, multi-agent systems, проєктування та масштабування векторних БД (Milvus, Pinecone, Qdrant, ChromaDB).
+Знання Kubernetes, Kubeflow, MLflow, інструментів моніторингу (Prometheus, Grafana, Weights & Biases).
+Досвід із model quantization, AI security (prompt injection prevention, content filtering).
+A/B-тестування AI-систем, багатомовні/українські NLP-моделі.
+14)досвід роботи з SQL не менше 1-го року;
+навички підготовки різних типів даних для моделювання;
+навички підготовки звітів для моніторингу результатів роботи моделі;
+навички навчання моделей машинного навчання;
+знання базових метрик машинного навчання;
+навички інтерпретації моделей машинного навчання.
+15)3+ роки досвіду в DS/ML, з них від 1 року — практична робота з LLM у реальних продакшн-проєктах.
+Досвід побудови RAG або агентних систем своїми руками (і розуміння, чому саме такі архітектурні рішення були обрані).
+Практика evaluation: збір golden datasets, вибірка метрик і відстеження деградацій.
+Впевнений Python (тести, рев'ю, структура сервісу) та вміння пояснити складні технічні речі нетехнічним стейкхолдерам.
+16)2–4+ years of experience in Computer Vision / Deep Learning 
+Hands-on experience with keypoint detection and matching models (e.g. SuperPoint, R2D2, DISK, LightGlue, SuperGlue) 
+Experience with image retrieval or metric learning systems 
+Strong understanding of geometric and motion-related computer vision concepts: 
+17)Досвід роботи з AI
+Знання мов програмування: Python, R, або інші, що використовуються для ML.
+Досвід роботи з бібліотеками TensorFlow, PyTorch, Scikit-learn тощо.
+Розуміння нейронних мереж, алгоритмів кластеризації, регресії та класифікації.
+Досвід роботи з базами даних (SQL, NoSQL).
+Вміння працювати з хмарними платформами (AWS, Google Cloud, Azure).
+Аналітичне мислення та навички вирішення проблем.
+Досвід у сфері NLP, комп’ютерного зору чи рекомендаційних систем буде перевагою.
+18)Python.
+REST API, JSON, OAuth.
+SQL.
+Практичний досвід роботи з API LLM: OpenAI, Anthropic, Gemini тощо.
+Розуміння MCP (Model Context Protocol).
+Досвід із RAG, embeddings, vector databases.
+Розуміння принципів AI agents / tool calling / function calling.
+Docker.
+Git.
+Linux.
+Базове розуміння інформаційної безпеки та контролю доступу.
+Практичний досвід роботи з open-source LLM (Llama, Qwen, Mistral, DeepSeek або аналогічними).
+Досвід проведення технологічного R&D, швидкого прототипування та перевірки AI-гіпотез.
+Навички стратегічного мислення та побудови дорожньої карти розвитку AI-напрямку.
+Здатність оцінювати бізнес-ефект від AI-рішень та пріоритизувати ініціативи відповідно до цілей компанії.
+Розуміння архітектури сучасних LLM та підходів до їх адаптації під бізнес-завдання.
+19) досвіду у сфері ML / data science / applied AI
+Впевнене володіння Python і бібліотеками (Pandas, NumPy, Scikit-learn, PyTorch/TensorFlow)
+Знання процесу: збір даних > препроцесинг > навчання > валідація > продакшен
+Досвід з хмарними платформами (AWS/GCP/Azure) для тренування та деплою моделей
+Розуміння, як працюють MLOps-практики (MLflow, Docker, CI/CD, Kubernetes) — буде плюсом
+Обов’язково практика в одній або кількох сферах: NLP, комп’ютерний зір, time-series, рекомендаційні системи
+Аналітичне мислення та вміння вирішувати складні технічні задачі
+20)Вища технічна освіта.
+Досвід комерційної розробки на Python від 3 років.
+Досвід роботи з API великих мовних моделей (LLM):
+Anthropic Claude / OpenAI та аналоги;
+Використання інструментів (Tool Use / Function Calling), формування структурованих відповідей;
+Проєктування та оптимізація промптів (Prompt Engineering).
+Досвід побудови рішень на основі RAG:
+Векторні бази даних (pgvector та інші);
+Підготовка та розбиття документів на фрагменти.
+Досвід інтеграції через REST API, JSON, вебхуки.
+Впевнене знання SQL.
+Досвід роботи з Git, Docker, CI/CD.
+
+Буде перевагою:
+Model Context Protocol (MCP);
+Microsoft Graph API / Power Automate / Azure.
+
+21)Вища технічна освіта.
+Досвід роботи від 1 років у розробленні ПЗ, системній інтеграції або AI-розробленні.
+Володіння Python або C#/.NET.
+Розуміння принципів роботи LLM та досвід інтеграції AI-сервісів через API.
+Знання REST API, SQL та принципів інтеграції інформаційних систем.
+Практичні навички роботи з Git, Docker та Linux.
+Англійська мова на рівні Intermediate (B1) або вище.
+Досвід розроблення AI-агентів, RAG-систем та MCP-серверів.
+Досвід роботи з векторними базами даних.
+Досвід розгортання локальних LLM та роботи з open-source моделями.
+Знання Ollama, vLLM, Hugging Face.
+Досвід роботи з CI/CD, моніторингом та забезпеченням інформаційної безпеки.
+
+22)HTML / CSS / Preprocessors
+
+Strong command of HTML5 and CSS3
+
+Hands-on experience with SASS, including mixins and style generators
+
+Ability to build cross-browser compatible, responsive layouts that work seamlessly across all screen sizes and devices
+
+JavaScript / TypeScript
+
+Confident use of modern JavaScript (ES6+)
+
+Solid foundational understanding of TypeScript
+
+Competence in handling and managing DOM events
+
+React & State Management
+
+Practical experience developing applications with React
+
+Experience applying modern React hooks in real projects
+
+Working knowledge of state management tools, including Redux
+
+23)Have a minimum of 2 years of commercial experience with Python/Django
+Have experience in REST API, Django REST Framework, JavaScript, jQuery, GiT, PostgreSQL, Unit tests, HTML and CSS
+Have experience in Linux Shell and have a good understanding of Linux OS
+Also have database knowledge, and the ability to write complex ORM queries.
+And you can understand the difference between ORM and plain SQL,
+Have a strong knowledge of OOP
+Knowing Flask, SCSS, React, Redux, Docker, Webpack is a big plus
+Are able to solve complex problems
+Have a good eye for detail
+Your responsibilities
+Develop and extend large Django based applications with REST API
+Writing unit test
+Integrating 3rd party solutions in the application
+Checking code on quality
+Writing clean PEP8 compliant code
+Meeting with team members
+Communicating directly to client on a daily basis
+
+24)Node.js / React
+.NET / React
+Python / React
+
+25)Шукатимеш і виправлятимеш дублікати, пропуски й розбіжності в таблицях BigQuery та Cloud SQL (PostgreSQL).
+Доповнюватимеш довідники та атрибути, яких бракує або які заповнені з помилками.
+Писатимеш SQL-перевірки на цілісність: чи зійшлася кількість рядків після завантаження, чи немає порожніх ключових полів, чи на місці всі звʼязки між таблицями. Ці перевірки ти загортатимеш у DAG-и в Airflow, щоб вони запускалися самі.
+Звірятимеш дані після міграції в BigQuery: чи збігаються суми й кількості зі старою системою.
+Куди далі:
+
+Якщо перші три місяці пройдуть добре, ти поступово перейдеш до задач data engineer: будуватимеш ETL/ELT-пайплайни, проєктуватимеш оптимізовані схеми в BigQuery з партиціюванням і кластеризацією, налаштовуватимеш моніторинг і шукатимеш, де можна зменшити витрати на запити.
+
+Що ми очікуємо:
+
+SQL на рівні, коли ти впевнено пишеш JOIN, GROUP BY і віконні функції та можеш розібратися, чому запит повертає не те, що ти очікував.
+Python на базовому рівні: пишеш скрипти, працюєш з pandas, читаєш чужий код.
+Розуміння основ: що таке первинний ключ і типи даних, чим таблиця фактів відрізняється від довідника.
+Базовий Git: commit, branch, pull request.
+Уважність і терпіння до рутини. Це дуже важливо.
+Швидкість: нам важливо швидко ловити й опрацьовувати помилки
+Відповідальність: якщо ти знайшов проблему, то доводиш її до кінця або чітко передаєш тому, хто може її вирішити.
+Буде плюсом:
+
+Будь-який досвід з GCP або іншою хмарою.
+Знайомство з Airflow чи іншим оркестратором.
+Пет-проєкт з даними, який можна показати: пайплайн, парсер, зібраний датасет.
+
+26)2+ years of professional experience as a Python Developer
+Proficiency in Python
+Experience in AI engineering
+Knowledge of SQL
+Expertise in AWS, AWS Glue, and Amazon Athena
+Skills in Pandas for data processing and analysis
+English level B2+ for effective communication
+Nice to have
+
+Familiarity with Apigee and REST
+Understanding of Bitbucket, GitHub, and Jenkins
+Competency in Microsoft Power BI
+
+27)4+ years of developing commercial projects using Python
+4+ years of developing commercial projects using Django
+Ability to work with the databases (not only through ORM)
+Django REST Framework & Celery knowledge
+Understanding of REST principles
+The knowledge of basic HTTP principles
+Experience with git & Github
+Knowledge of the agile & scrum the basics
+Ability to communicate in English
+Would be a plus:
+Experience with Redis
+Advanced knowledge of PostgreSQL
+Familiarity with MongoDB
+
+28)1+ year experience using Python;
+Comfortable with SQL;
+GIT, GNU Linux;
+Strong logic and problem-solving skills;
+Trustworthy and reliable;
+Attention to detail and accuracy;
+Strong work ethic and a sense of urgency in solving problems;
+Willingness to learn and grow;
+Intermediate English level.
+
+29)At least 1 years IT professional
+At least 1 years experience with .Net
+Good knowledge of C#
+Experience working with Visual Studio
+Experience with SQL SQL Server and Windows Server
+Experience with Javascript, HTML JQuery
+You work with the principles SOLID, KISS, DRY
+Strong work drive, drive to perform and grow
+Clean and Clear coding
+Working experience with the following Tools: Git, JIRA
+Experience in working with API’s
+Professional attitude and work ethics
+
+30)Уверенное знание Python3 (опыт от 2х лет);
+Отличное знание языка программирования Python;
+Знание фреймворка Django;
+Опыт решения задач, связанных с асинхронным программированием;
+Обязанности:
+Проектирование и разработка новых и существующих проектов;
+Разработка API для клиентских приложений и сервисов;
+Участие в оценке проектов;
+Ответственность за свою работу.
+Будет плюсом:
+Знание Flask (Eve), Tornado;
+Опыт роботы с noSQL.
